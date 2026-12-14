@@ -1,1 +1,2 @@
-let{readdirSync:r,readFileSync:f,writeFileSync:w}=require('fs'),n=r('/input')[0];w(`/output/${n.slice(0,-2)}out`,(f('/input/'+n)+'').replace(/.*\n/,'').replace(/(.)\1*/g,m=>m.length+m[0]))
+({readdirSync:a,readFileSync:b,writeFileSync:c}=require('fs'));n=a('/input')[0];
+c(`/output/${n.slice(0,-2)}out`,(b('/input/'+n)+'').replace(/.*\n/,'').replace(/(.)\1*/g,s=>s.length+s[0]))
